@@ -1,7 +1,7 @@
 Welcome to the Ender Dragon Destroys End Island wiki!
 
 # Configuration
-_debrisUpdateInterval_ - How often flying debris created by dragon should visually update.
+_debrisUpdateInterval_ - How often flying debris created by dragon should visually update (once per ticks) (in vanilla Minecraft this value is always 20).
 
 _debrisSpawnChance_ - Adjust chance of debris spawn (for better performance).
 
