@@ -9,7 +9,7 @@ _dragonTransparentFluids_ - Whether dragon should fly through water and lava or 
 
 _destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away.
 
-_protectBlocksWithNBT_ - If true, blocks that contain NBT data will be deleted.
+_protectBlocksWithNBT_ - If true, blocks that contain NBT data will be protected.
 
 _loudDestruction_ - Amplifies the Ender Dragon's block destruction sounds.
 
