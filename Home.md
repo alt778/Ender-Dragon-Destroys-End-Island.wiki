@@ -13,4 +13,4 @@ _protectBlocksWithNBT_ - If true, blocks that contain NBT data will be protected
 
 _loudDestruction_ - Amplifies the Ender Dragon's block destruction sounds.
 
-**[Configuration documentation can be found here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vTQTQS0RFXpPgNg_qUaGsJhKluoNJW-lyqE0EkT-wXZOC7_Bl1r9ZaZlW_hae7jqFYhd__qlOhGqLzk/pubhtml?gid=820776045&single=true)**
+**[Configuration documentation can be found here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQl49q6b92GbWIzk2shL5Y4cJxWG6E8ga_8W4lbmv5j7Mf5Jh9rLUB3dA6ChGSiG0nM4Dkqn-6cwl50/pubhtml?gid=1712889867&single=true)**
