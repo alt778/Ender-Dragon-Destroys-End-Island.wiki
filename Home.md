@@ -1,5 +1,11 @@
 Welcome to the Ender Dragon Destroys End Island wiki!
 
+# Complementary Shaders Compatibility
+
+If debris created by the Ender Dragon appears white when using Complementary Shaders, disable fog in the shader settings:
+
+Shader Pack Settings → Atmosphere → Fog → OFF
+
 # Configuration
 _debrisUpdateInterval_ - How often flying debris created by dragon should visually update (once per ticks) (in vanilla Minecraft this value is always 20).
 
