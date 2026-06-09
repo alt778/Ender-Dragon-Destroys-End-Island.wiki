@@ -1,5 +1,7 @@
 Welcome to the Ender Dragon Destroys End Island wiki!
 
+This mod only modifies the Ender Dragon. It does not modify the End dimension.
+
 # Complementary Shaders Compatibility
 
 If debris created by the Ender Dragon appears white when using Complementary Shaders, disable fog in the shader settings:
