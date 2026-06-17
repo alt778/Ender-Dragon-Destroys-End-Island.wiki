@@ -9,7 +9,7 @@ If debris created by the Ender Dragon appears white when using Complementary Sha
 Shader Pack Settings → Atmosphere → Fog → OFF
 
 # Configuration
-_debrisUpdateInterval_ - How often flying debris created by dragon should visually update (once per ticks) (in vanilla Minecraft this value is always 20).
+_debrisUpdateInterval_ - Controls how often flying debris created by dragon should visually update (update once per <value> ticks) (in vanilla Minecraft this value is always 20).
 
 _debrisSpawnChance_ - Adjust chance of debris spawn (for better performance).
 
