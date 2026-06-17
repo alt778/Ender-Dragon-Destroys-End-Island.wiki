@@ -15,7 +15,7 @@ _debrisSpawnChance_ - Adjust chance of debris spawn (for better performance).
 
 _dragonTransparentFluids_ - Whether dragon should fly through water and lava or destroy them.
 
-_destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away.
+_destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away. Ignored if dragonTransparentFluids is false.
 
 _protectBlocksWithNBT_ - If true, blocks that contain NBT data will be protected.
 
