@@ -23,6 +23,8 @@ For servers: version 1.1.2 of the mod is recommended.
 
 All versions of this mod below 2.0.0 should work on servers.
 
+This mod is only required on servers.
+
 # Complementary Shaders Compatibility
 
 If debris created by the Ender Dragon appears white when using Complementary Shaders, disable fog in the shader settings:
