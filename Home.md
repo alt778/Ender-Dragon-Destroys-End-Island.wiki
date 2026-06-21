@@ -3,7 +3,8 @@
 ### This mod only modifies the Ender Dragon. It does not modify the End dimension.
 
 # Configuration
-_debrisUpdateInterval_ - How often flying debris created by the Ender Dragon should visually update. Smaller values usually mean more frequent visual synchronization (smoother), but worse network performance. Default: 4. Range: 1 ~ 20.
+
+_debrisUpdateInterval_ - Controls how often flying debris created by the Ender Dragon should visually update (update once per <value> ticks) (in vanilla Minecraft this value is always 20). Default: 4. Range: 1 ~ 20.
 
 _debrisSpawnChance_ - Controls the debris spawn chance. Reduce this value to improve performance. Default: 75. Range: 0 ~ 100.
 
