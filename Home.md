@@ -25,7 +25,8 @@ All legacy mod versions below **2.0.0** should work correctly on servers.
 
 This mod is server-side only. Players do not need to install it on their client to join.
 
-Installing the mod on both the server and client may cause lag, so it is recommended to install the mod on the server only.
+??? - Installing the mod on both the server and client may cause lag, so it is recommended to install the mod on the server only.
+
 # Complementary Shaders Compatibility
 
 If debris created by the Ender Dragon appears white when using Complementary Shaders, disable fog in the shader settings:
