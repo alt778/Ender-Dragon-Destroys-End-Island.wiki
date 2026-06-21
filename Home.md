@@ -19,12 +19,13 @@ _loudDestruction_ - Makes the Ender Dragon's block destruction sounds much loude
 
 # Servers
 
-For servers: version 1.1.2 of the mod is recommended.
+For servers, mod version **2.1.1** or newer is recommended.
 
-All versions of this mod below 2.0.0 should work on servers.
+All legacy mod versions below **2.0.0** should work correctly on servers.
 
-This mod is only required on servers.
+This mod is server-side only. Players do not need to install it on their client to join.
 
+Installing the mod on both the server and client may cause lag, so it is recommended to install the mod on the server only.
 # Complementary Shaders Compatibility
 
 If debris created by the Ender Dragon appears white when using Complementary Shaders, disable fog in the shader settings:
