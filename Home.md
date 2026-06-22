@@ -20,13 +20,15 @@ _loudDestruction_ - Makes the Ender Dragon's block destruction sounds much loude
 
 # Servers
 
-For servers, mod version **2.1.1** or newer is recommended.
+For Neoforge/Forge servers, mod version 2.1.1 or newer is recommended.
 
-All legacy mod versions below **2.0.0** should work correctly on servers.
+For Fabric servers, mod version 2.1.0 or newer is recommended.
+
+All legacy mod versions below 2.0.0 should work correctly on servers.
 
 This mod is server-side only. Players do not need to install it on their client to join.
 
-??? - Installing the mod on both the server and client may cause lag, so it is recommended to install the mod on the server only.
+In addition to multiplayer servers, the mod works in singleplayer.
 
 # Complementary Shaders Compatibility
 
