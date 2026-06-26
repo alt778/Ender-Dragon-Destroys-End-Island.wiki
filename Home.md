@@ -6,7 +6,7 @@
 
 _debrisUpdateInterval_ - Controls how often flying debris created by the Ender Dragon should visually update (update once per \<value\> ticks) (in vanilla Minecraft this value is always 20). Default: 4. Range: 1 ~ 20.
 
-_debrisSpawnChance_ - Controls the debris spawn chance. Reduce this value to improve performance. Default: 75. Range: 0 ~ 100.
+_debrisSpawnChance_ - Controls the debris spawn chance. Reduce this value to improve performance. This value is specified in **%**. Default: 75. Range: 0 ~ 100.
 
 _debrisMaxDamage_ - Controls the maximum damage falling debris can deal on impact. Damage increases with fall distance, up to this limit. This value is specified in HP (1 heart = 2 HP). Default: 30. Range: 0 ~ 100.
 
