@@ -8,11 +8,19 @@ _debrisUpdateInterval_ - Controls how often flying debris created by the Ender D
 
 _debrisSpawnChance_ - Controls the debris spawn chance. Reduce this value to improve performance. Default: 75. Range: 0 ~ 100.
 
+_debrisMaxDamage_ - Controls the maximum damage falling debris can deal on impact. Damage increases with fall distance, up to this limit. This value is specified in HP (1 heart = 2 HP). Default: 30. Range: 0 ~ 100.
+
+_debrisDistanceDamage_ - Controls how many blocks falling debris must travel before reaching maximum damage. This value is specified in blocks (distance). Default: 15. Range: 1 ~ 60.
+
+_strongerDebrisLaunch_ - Whether to use a more advanced launch velocity calculation when creating debris. Default: true.
+
 _dragonTransparentFluids_ - Whether the Ender Dragon should fly through water and lava or destroy them. Leaving this disabled can cause visual artifacts in large bodies of water. Default: true.
 
 _destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away. If false, they are transparent to the Ender Dragon. Ignored if __dragonTransparentFluids__ is false. Default: true.
 
 _protectBlocksWithNBT_ - If false, blocks that contain NBT data will be deleted. If true, they will be transparent to the Ender Dragon. Default: true.
+
+_protectDragonFromEndermen_ - If true, prevents Endermen from targeting the Ender Dragon. If false, Endermen will target the Ender Dragon when damaged by it, as in vanilla. Default: true.
 
 _loudDestruction_ - Makes the Ender Dragon's block destruction sounds much louder. Default: true.
 
