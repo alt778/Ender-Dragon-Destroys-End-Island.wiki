@@ -16,7 +16,7 @@ _strongerDebrisLaunch_ - Whether to use a more advanced launch velocity calculat
 
 _dragonTransparentFluids_ - Whether the Ender Dragon should fly through water and lava or destroy them. Leaving this disabled can cause visual artifacts in large bodies of water. Default: true.
 
-_destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away. If false, they are transparent to the Ender Dragon. Ignored if __dragonTransparentFluids__ is false. Default: true.
+_destroyWaterloggedBlocks_ - If true, waterlogged blocks become debris and fly away. If false, they are transparent to the Ender Dragon. Ignored if _dragonTransparentFluids_ is false. Default: true.
 
 _protectBlocksWithNBT_ - If false, blocks that contain NBT data will be deleted. If true, they will be transparent to the Ender Dragon. Default: true.
 
