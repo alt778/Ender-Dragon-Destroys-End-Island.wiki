@@ -37,3 +37,5 @@ All legacy mod versions below 2.0.0 should work correctly on servers.
 This mod is server-side only. Players do not need to install it on their client to join.
 
 In addition to multiplayer servers, the mod works in singleplayer.
+
+The 1.20.1 Forge version must be installed on both the client and the server when used with Dragon Mounts: Legacy or Ice and Fire: Dragons.
