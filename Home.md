@@ -38,4 +38,4 @@ This mod is server-side only. Players do not need to install it on their client 
 
 In addition to multiplayer servers, the mod works in singleplayer.
 
-The 1.20.1 Forge version must be installed on both the client and the server when used with Dragon Mounts: Legacy or Ice and Fire: Dragons.
+The 1.20.1 Forge version must be installed on both the client and the server when used with Dragon Mounts: Legacy, Ice and Fire: Dragons, or both.
