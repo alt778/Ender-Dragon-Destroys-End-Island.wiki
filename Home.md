@@ -24,6 +24,8 @@ _protectDragonFromEndermen_ - If true, prevents Endermen from targeting the Ende
 
 _loudDestruction_ - Makes the Ender Dragon's block destruction sounds much louder. Default: true.
 
+_dragonImmuneBlocks_ - You can now customize the list of blocks the Ender Dragon cannot destroy in the config file, using block IDs or tags.
+
 **[Detailed information about block destruction behavior can be found here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vQl49q6b92GbWIzk2shL5Y4cJxWG6E8ga_8W4lbmv5j7Mf5Jh9rLUB3dA6ChGSiG0nM4Dkqn-6cwl50/pubhtml?gid=1712889867&single=true)**
 
 # Servers
